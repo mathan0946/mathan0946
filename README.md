@@ -29,13 +29,6 @@ Welcome to my GitHub profile! I'm a passionate Computer Science and Engineering 
   - **LLMs (Large Language Models)**: Leveraging advanced models like GPT and BERT for generating and understanding complex textual data.
 - **Web Dev**: HTML, CSS, JavaScript (with transitions and animations!).
 
----
-
-## 📈 GitHub Stats
-
-![Mathana Guru Sabareesan's GitHub stats](https://github-readme-stats.vercel.app/api?username=yourusername&show_icons=true&theme=radical)
-
----
 
 ## 📌 Highlighted Projects
 
