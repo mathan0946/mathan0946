@@ -15,13 +15,6 @@ Welcome to my GitHub profile! I'm a passionate Computer Science and Engineering 
   - Predictive modeling for EV charging metrics.
 - ✨ **Hobbies**: Coding, solving algorithmic problems, and participating in hackathons, solving leetcode problems.
   
----
-
-- 🧮 [LeetCode Profile](https://leetcode.com/Mathan_09)
-  
-![LeetCode Stats](https://leetcard.jacoblin.cool/Mathan_09?theme=dark&font=JetBrains%20Mono)
-
----
 
 ## 🔧 Technologies & Tools
 
