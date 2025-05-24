@@ -1,6 +1,6 @@
 # Hi there, I'm Mathana Guru Sabareesan S! 👋
 
-Welcome to my GitHub profile! I'm a passionate Computer Science and Engineering (CSE-AI) student at Amrita University, building innovative solutions at the intersection of artificial intelligence, educational technology, and web development.
+Welcome to my GitHub profile! I'm a passionate Computer Science and Engineering (CSE-AI) student at Amrita University, building innovative solutions at the intersection of artificial intelligence, educational technology, agricultural innovation, and web development.
 
 ---
 
@@ -12,6 +12,7 @@ I'm passionate about creating **practical, impactful solutions** that solve real
 - **🤖 AI/ML Systems**: Developing intelligent applications using transformer models, BERT, and advanced NLP techniques
 - **🌐 Full-Stack Development**: Building responsive web applications with modern frameworks
 - **📚 Educational Technology**: Creating innovative learning platforms and AI-powered educational tools
+- **🌱 Agricultural AI**: Applying computer vision and ML to crop disease detection and precision farming
 - **🏥 Healthcare AI**: Applying machine learning to medical diagnosis and treatment recommendations
 - **🔬 Research & Innovation**: Contributing to academic research in AI and publishing findings
 
@@ -52,6 +53,7 @@ I'm passionate about creating **practical, impactful solutions** that solve real
 **🔬 Specialized Technologies:**
 - **🤖 Deep Learning**: BERT, Transformers, Neural Networks, NLP Models
 - **🎓 EdTech**: Interactive learning systems, AI tutoring, educational analytics
+- **🌱 AgriTech**: Computer vision for crop monitoring, disease detection, precision agriculture
 - **👁️ Computer Vision**: Image processing, filtering algorithms, medical imaging
 - **📊 Data Science**: Predictive modeling, statistical analysis, data visualization
 
@@ -123,22 +125,23 @@ A comprehensive platform that transforms how academic papers are evaluated, revi
 
 <div align="center">
 
-### 🏥 **Healthcare AI Solutions**
+### 🌱 **Agricultural AI & Smart farming**
 
 </div>
 
 ### 🍅 TomatoCare: AI Smart Disease Detection & Treatment System
-> *Precision healthcare through advanced computer vision*
+> *Revolutionizing agriculture through precision AI diagnostics*
 
-An intelligent healthcare application leveraging AI for early disease detection and personalized treatment recommendations.
+An intelligent agricultural AI platform that transforms crop disease management through advanced computer vision and machine learning, empowering farmers with early detection and precision treatment solutions.
 
 **🚀 Key Features:**
-- **📷 Advanced Vision**: State-of-the-art image analysis for disease identification
-- **💊 Smart Recommendations**: AI-driven personalized treatment suggestions
-- **👩‍⚕️ Healthcare Ready**: Professional-grade interface for medical use
-- **📊 Analytics Dashboard**: Comprehensive health insights and reporting
+- **🔍 Advanced Plant Vision**: State-of-the-art computer vision for accurate disease identification in tomato crops
+- **💊 Smart Treatment Plans**: AI-driven personalized treatment recommendations for optimal crop health
+- **👨‍🌾 Farmer-Friendly Interface**: Intuitive design accessible to farmers with varying tech backgrounds
+- **📊 Crop Analytics**: Comprehensive health monitoring and predictive insights for better yields
+- **🌍 Scalable Agriculture**: Adaptable system for various crop types and farming scales
 
-[🔗 **Healthcare AI**](https://github.com/mathan0946/TomatoCare-AI-Smart-Disease-Detection-and-Treatment-Recommendation-System)
+[🔗 **AgriTech Solution**](https://github.com/mathan0946/TomatoCare-AI-Smart-Disease-Detection-and-Treatment-Recommendation-System)
 
 ---
 
@@ -148,18 +151,6 @@ An intelligent healthcare application leveraging AI for early disease detection 
 
 </div>
 
-### 🖼️ Advanced Image Filter Application
-> *High-performance image processing with optimized algorithms*
-
-A sophisticated image processing engine built with C for maximum performance and precision.
-
-**🚀 Key Features:**
-- **⚡ Lightning Fast**: Optimized C implementation for superior performance
-- **🎨 Multiple Filters**: Advanced mean, median, and hybrid filtering
-- **🔧 Direct Control**: Low-level BMP manipulation for pixel-perfect results
-- **📐 Algorithm Focus**: Mathematical precision in image enhancement
-
-[🔗 **Image Engine**](https://github.com/mathan0946/Image-Filter-Application-using-C-language)
 
 ### ⚡ EV Charging Session Analytics & Prediction
 > *Smart energy management through predictive analytics*
@@ -172,22 +163,6 @@ A machine learning platform optimizing electric vehicle charging through intelli
 - **⚡ Optimization**: Energy efficiency through intelligent algorithms
 - **📈 Data Insights**: Actionable intelligence for charging infrastructure
 
-[🔗 **EV Analytics**](https://github.com/mathan0946/EV-Charging-Session-Duration-Prediction)
-
-### 🔍 BERT-Powered Plagiarism Detection System
-> *Academic integrity through advanced NLP*
-
-A cutting-edge plagiarism detection system using transformer models for precise semantic analysis.
-
-**🚀 Key Features:**
-- **🧠 BERT Intelligence**: State-of-the-art semantic similarity detection
-- **📄 Multi-format**: Comprehensive text, document, and database analysis
-- **📊 Detailed Reports**: Professional plagiarism analysis with source mapping
-- **🎯 High Accuracy**: Transformer-based precision detection
-
-[🔗 **Plagiarism AI**](https://github.com/mathan0946/Plagiarism-Detector-Using-BERT)
-
----
 
 ## 🎓 Academic & Research Background
 
@@ -197,7 +172,7 @@ A cutting-edge plagiarism detection system using transformer models for precise 
 
 **Research Interests**:
 - 🧠 Advanced NLP and transformer architectures
-- 🏥 Healthcare AI applications and medical imaging
+- 🌱 Agricultural AI and precision farming technologies
 - 🎓 Educational technology and adaptive learning systems
 - 📚 Academic research automation and intelligent evaluation
 - ♿ Accessibility technologies and inclusive design
@@ -212,9 +187,9 @@ A cutting-edge plagiarism detection system using transformer models for precise 
 |:---:|:---:|:---:|
 | Every project addresses genuine problems with practical solutions | From low-level C programming to advanced AI model implementation | Focus on accessibility, usability, and inclusive technology |
 
-| 💡 **Innovation** | 📚 **Academic Rigor** | 🎓 **EdTech Focus** |
+| 💡 **Innovation** | 📚 **Academic Rigor** | 🌱 **AgriTech & EdTech Focus** |
 |:---:|:---:|:---:|
-| Combining multiple technologies to create novel solutions | Research-backed approaches with proper evaluation metrics | Advancing education through intelligent, adaptive technologies |
+| Combining multiple technologies to create novel solutions | Research-backed approaches with proper evaluation metrics | Advancing agriculture and education through intelligent, adaptive technologies |
 
 </div>
 
@@ -247,29 +222,6 @@ A cutting-edge plagiarism detection system using transformer models for precise 
 
 </div>
 
-**🔥 Current Opportunities I'm Excited About:**
-
-- **🎓 EdTech Innovation**: Building next-generation learning platforms and AI-powered educational tools
-- **🏥 Healthcare AI**: Developing intelligent systems for medical diagnosis and treatment optimization  
-- **🔬 Research Partnerships**: Contributing to academic papers and presenting at conferences
-- **💻 Full-Stack Development**: Creating responsive, user-centric web applications with modern tech stacks
-- **🤖 AI/ML Consulting**: Helping organizations implement intelligent solutions and automation
-
-**🤝 Looking to Connect With:**
-
-- **Startups** working on EdTech or HealthTech solutions
-- **Research teams** focusing on NLP, computer vision, or accessibility tech
-- **Open-source communities** building impactful tools and platforms
-- **Companies** seeking AI/ML interns or full-stack developers
-- **Fellow developers** interested in collaborative projects and knowledge sharing
-
-**💼 Available For:**
-- Summer 2025 internships in AI/ML or software development
-- Freelance projects in web development and AI consulting
-- Research collaborations and academic paper contributions
-- Hackathons and competitive programming events
-
----
 
 <div align="center">
 
