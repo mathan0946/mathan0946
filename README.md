@@ -228,8 +228,6 @@ A machine learning platform optimizing electric vehicle charging through intelli
 <h2>💫 "Building tomorrow's educational technology today, one commit at a time." 🚀</h2>
 
 <p>
-<img src="https://komarev.com/ghpvc/?username=mathan0946&color=blueviolet&style=for-the-badge&label=Profile+Views" alt="Profile Views"/>
-<img src="https://img.shields.io/github/followers/mathan0946?color=blue&style=for-the-badge&logo=github&label=Followers" alt="GitHub Followers"/>
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer"/>
