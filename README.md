@@ -76,7 +76,7 @@ An innovative EdTech platform that revolutionizes sign language education throug
 - **♿ Accessibility First**: Inclusive design for diverse learning needs
 - **📊 Progress Tracking**: AI-driven analytics for personalized learning journeys
 
-[🔗 **Explore Project**](https://github.com/mathan0946/AI-Powered-Multilingual-Sign-Language-Learning-Assistant) | ![Stars](https://img.shields.io/github/stars/mathan0946/AI-Powered-Multilingual-Sign-Language-Learning-Assistant?style=social)
+[🔗 **Explore Project**](https://github.com/mathan0946/AI-Powered-Multilingual-Sign-Language-Learning-Assistant)
 
 ---
 
@@ -96,7 +96,7 @@ An enhanced gaming experience featuring sophisticated AI opponents and seamless 
 - **🌐 Multiplayer Magic**: Real-time networked gameplay experience
 - **🎨 Modern Interface**: Clean, responsive UI with smooth animations
 
-[🔗 **Play & Code**](https://github.com/mathan0946/Java-Based-Smart-Tic-Tac-Toe-With-Minimax-Ai-and-Multiplayer) | ![Stars](https://img.shields.io/github/stars/mathan0946/Java-Based-Smart-Tic-Tac-Toe-With-Minimax-Ai-and-Multiplayer?style=social)
+[🔗 **Play & Code**](https://github.com/mathan0946/Java-Based-Smart-Tic-Tac-Toe-With-Minimax-Ai-and-Multiplayer)
 
 ---
 
@@ -117,7 +117,7 @@ A comprehensive platform that transforms how academic papers are evaluated, revi
 - **📈 Evaluation Metrics**: Comprehensive scoring with detailed feedback
 - **📋 Automated Reports**: Professional evaluation summaries
 
-[🔗 **Research Tool**](https://github.com/mathan0946/AI-Powered-Research-Paper-Evaluation-and-Conference-Matching-System) | ![Stars](https://img.shields.io/github/stars/mathan0946/AI-Powered-Research-Paper-Evaluation-and-Conference-Matching-System?style=social)
+[🔗 **Research Tool**](https://github.com/mathan0946/AI-Powered-Research-Paper-Evaluation-and-Conference-Matching-System)
 
 ---
 
@@ -138,7 +138,7 @@ An intelligent healthcare application leveraging AI for early disease detection 
 - **👩‍⚕️ Healthcare Ready**: Professional-grade interface for medical use
 - **📊 Analytics Dashboard**: Comprehensive health insights and reporting
 
-[🔗 **Healthcare AI**](https://github.com/mathan0946/TomatoCare-AI-Smart-Disease-Detection-and-Treatment-Recommendation-System) | ![Stars](https://img.shields.io/github/stars/mathan0946/TomatoCare-AI-Smart-Disease-Detection-and-Treatment-Recommendation-System?style=social)
+[🔗 **Healthcare AI**](https://github.com/mathan0946/TomatoCare-AI-Smart-Disease-Detection-and-Treatment-Recommendation-System)
 
 ---
 
@@ -159,7 +159,7 @@ A sophisticated image processing engine built with C for maximum performance and
 - **🔧 Direct Control**: Low-level BMP manipulation for pixel-perfect results
 - **📐 Algorithm Focus**: Mathematical precision in image enhancement
 
-[🔗 **Image Engine**](https://github.com/mathan0946/Image-Filter-Application-using-C-language) | ![Stars](https://img.shields.io/github/stars/mathan0946/Image-Filter-Application-using-C-language?style=social)
+[🔗 **Image Engine**](https://github.com/mathan0946/Image-Filter-Application-using-C-language)
 
 ### ⚡ EV Charging Session Analytics & Prediction
 > *Smart energy management through predictive analytics*
@@ -172,7 +172,7 @@ A machine learning platform optimizing electric vehicle charging through intelli
 - **⚡ Optimization**: Energy efficiency through intelligent algorithms
 - **📈 Data Insights**: Actionable intelligence for charging infrastructure
 
-[🔗 **EV Analytics**](https://github.com/mathan0946/EV-Charging-Session-Duration-Prediction) | ![Stars](https://img.shields.io/github/stars/mathan0946/EV-Charging-Session-Duration-Prediction?style=social)
+[🔗 **EV Analytics**](https://github.com/mathan0946/EV-Charging-Session-Duration-Prediction)
 
 ### 🔍 BERT-Powered Plagiarism Detection System
 > *Academic integrity through advanced NLP*
@@ -185,7 +185,7 @@ A cutting-edge plagiarism detection system using transformer models for precise 
 - **📊 Detailed Reports**: Professional plagiarism analysis with source mapping
 - **🎯 High Accuracy**: Transformer-based precision detection
 
-[🔗 **Plagiarism AI**](https://github.com/mathan0946/Plagiarism-Detector-Using-BERT) | ![Stars](https://img.shields.io/github/stars/mathan0946/Plagiarism-Detector-Using-BERT?style=social)
+[🔗 **Plagiarism AI**](https://github.com/mathan0946/Plagiarism-Detector-Using-BERT)
 
 ---
 
@@ -220,26 +220,7 @@ A cutting-edge plagiarism detection system using transformer models for precise 
 
 ---
 
-## 📈 GitHub Stats & Activity
 
-<div align="center">
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=mathan0946&show_icons=true&theme=radical&include_all_commits=true&count_private=true"/>
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mathan0946&layout=compact&langs_count=8&theme=radical"/>
-
-</div>
-
-<div align="center">
-
-[![GitHub Streak](https://streak-stats.demolab.com/?user=mathan0946&theme=radical)](https://git.io/streak-stats)
-
-</div>
-
-<div align="center">
-
-![Profile Trophy](https://github-profile-trophy.vercel.app/?username=mathan0946&theme=radical&row=1&column=6)
-
-</div>
 
 ---
 
@@ -258,20 +239,47 @@ A cutting-edge plagiarism detection system using transformer models for precise 
 
 ---
 
-## 🤝 Open to Opportunities
+## 🚀 Let's Collaborate & Build the Future
 
 <div align="center">
 
-| 💼 **Internships** | 🤝 **Collaborations** | 🆓 **Freelance** | 🔬 **Research** |
-|:---:|:---:|:---:|:---:|
-| AI/ML Engineering | Open-source projects | Web development | Academic partnerships |
-| Full-stack development | Hackathons | AI consulting | Conference presentations |
-| EdTech innovation | Research papers | Technical writing | Paper publications |
+### 💡 Always excited to work on innovative projects that make a real impact!
 
 </div>
 
+**🔥 Current Opportunities I'm Excited About:**
+
+- **🎓 EdTech Innovation**: Building next-generation learning platforms and AI-powered educational tools
+- **🏥 Healthcare AI**: Developing intelligent systems for medical diagnosis and treatment optimization  
+- **🔬 Research Partnerships**: Contributing to academic papers and presenting at conferences
+- **💻 Full-Stack Development**: Creating responsive, user-centric web applications with modern tech stacks
+- **🤖 AI/ML Consulting**: Helping organizations implement intelligent solutions and automation
+
+**🤝 Looking to Connect With:**
+
+- **Startups** working on EdTech or HealthTech solutions
+- **Research teams** focusing on NLP, computer vision, or accessibility tech
+- **Open-source communities** building impactful tools and platforms
+- **Companies** seeking AI/ML interns or full-stack developers
+- **Fellow developers** interested in collaborative projects and knowledge sharing
+
+**💼 Available For:**
+- Summer 2025 internships in AI/ML or software development
+- Freelance projects in web development and AI consulting
+- Research collaborations and academic paper contributions
+- Hackathons and competitive programming events
+
 ---
 
-*"Building tomorrow's technology today, one commit at a time."* 🚀
+<div align="center">
 
-![Profile Views](https://komarev.com/ghpvc/?username=mathan0946&color=brightgreen)
+<h2>💫 "Building tomorrow's educational technology today, one commit at a time." 🚀</h2>
+
+<p>
+<img src="https://komarev.com/ghpvc/?username=mathan0946&color=blueviolet&style=for-the-badge&label=Profile+Views" alt="Profile Views"/>
+<img src="https://img.shields.io/github/followers/mathan0946?color=blue&style=for-the-badge&logo=github&label=Followers" alt="GitHub Followers"/>
+</p>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer"/>
+
+</div>
