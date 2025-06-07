@@ -3,7 +3,6 @@
 Welcome to my GitHub profile! I'm a passionate Computer Science and Engineering (CSE-AI) student at Amrita University, building innovative solutions at the intersection of artificial intelligence, educational technology, agricultural innovation, and web development.
 
 ---
-
 ## 🚀 What I'm Building
 
 
