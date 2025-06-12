@@ -67,7 +67,7 @@ I'm passionate about creating **practical, impactful solutions** that solve real
 
 </div>
 
-### 🤖 AI-Powered Multilingual Sign Language Learning Assistant
+### 🤖 AI-Powered Multilingual Learning Assistant With Sign Language
 > *Breaking communication barriers through intelligent, adaptive learning*
 
 An innovative EdTech platform that revolutionizes sign language education through AI-powered recognition and personalized learning paths.
