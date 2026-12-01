@@ -23,7 +23,6 @@ I build AI systems that have to work outside the notebook. That means multi-agen
 | | |
 |---|---|
 | **Now** | 11-month internship at **Infineon Technologies, Bengaluru** (Jul 2026 – Jun 2027) |
-| **Building** | **AgenticGrid**: an agentic root-cause-analysis platform for power grids (final-year thesis) |
 | **Signal** | **7th of 10,000** at the IIT Kharagpur Data Science Hackathon 2024 (GenAI + zero-shot classification, top 0.1%) |
 | **Shipped** | 30+ projects across energy, healthcare, agriculture, education, finance and developer tooling |
 
@@ -78,6 +77,22 @@ Most of my recent work is agentic: LLMs that plan, call tools, check their own w
 - **Amply knowledge chat:** An MCP-backed LangGraph agent that routes questions, plans tool calls, auto-generates Cypher from the live graph schema and self-repairs failed lookups.
 - **Runs offline:** Switch between Gemini, Claude or a local Llama 3.2 3B on Ollama. Full RCA takes about 1.5 s on a 4 GB RTX 3050, so it can run on-premise and air-gapped.
 - **Full stack:** pandapower IEEE 14/39-bus simulator → Kafka streaming → FastAPI + WebSockets → React/TypeScript control-room UI and a React Native mobile app, deployable to GCP Cloud Run.
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+
+#### 🧴 [DermaQ](https://github.com/mathan0946/DermaQ-App-APK) · [download APK](https://github.com/mathan0946/DermaQ-App-APK/releases/latest) · 🔒 source private
+`React Native` `Expo` `TypeScript` `FastAPI` `GPT-4o-mini` `Google Cloud Vision` `Sarvam AI` `Firebase` `Cloud Run`
+
+**AI skincare app, shipped end to end.** It reads the ingredient label on any product, explains what's in it and builds routines that adapt to your skin and the weather. It's available as an installable Android app.
+
+- **Ingredient intelligence:** Google Cloud Vision OCR with image preprocessing and a fallback OCR engine extracts the ingredients. An LLM then analyses each one for safety, irritation risk and compatibility with the user's skin profile.
+- **Product comparison:** Scan two products and get a side-by-side breakdown with a compatibility score.
+- **Multilingual voice assistant:** A GPT-4o-mini skincare assistant you can talk to. Sarvam AI provides translation and Bulbul text-to-speech across 10 Indian languages.
+- **Context-aware routines:** Morning and night routines adapt to live weather (UV, humidity, temperature) and to the skin profile captured during onboarding.
+- **Production plumbing:** Firebase Auth (email and Google OAuth) and Firestore, Razorpay subscriptions, and a Dockerised FastAPI backend on Cloud Run with Secret Manager. CI/CD runs on Cloud Build and GitHub Actions, and Android builds ship through Expo EAS.
 
 </td>
 </tr>
@@ -146,10 +161,10 @@ Time-series forecasting that reports its own confidence: **1.78% test MAPE**, mu
 </td>
 <td width="50%" valign="top">
 
-#### [DermaQ](https://github.com/mathan0946/DermaQ-App-APK) · [download APK](https://github.com/mathan0946/DermaQ-App-APK/releases/latest)
-`React Native` `FastAPI` `OCR` `Firebase` `EAS CI/CD`
+#### [Comparative NER for Materials Science](https://github.com/mathan0946/Comparative-Analysis-of-NLP-Architectures-for-Materials-Science-Named-Entity-Recognition)
+`Transformers` `NER` `Benchmarking`
 
-AI skincare app that's live as an Android APK. It scans ingredient labels with OCR and scores them for safety, compares products side by side, adapts routines to the weather and includes a voice-enabled multilingual assistant. Built with Expo, a FastAPI backend and Firebase. The source is private.
+Benchmarks NLP architectures for named-entity recognition on materials-mechanics and fatigue literature, a low-resource scientific domain.
 
 </td>
 </tr>
@@ -161,7 +176,6 @@ AI skincare app that's live as an Android APK. It scans ingredient labels with O
 
 | Project | What it is |
 |---|---|
-| [Comparative NER for Materials Science](https://github.com/mathan0946/Comparative-Analysis-of-NLP-Architectures-for-Materials-Science-Named-Entity-Recognition) | Benchmarks NLP architectures for NER on materials-mechanics and fatigue literature |
 | [Fairness Audit of NYC Taxi Pricing](https://github.com/mathan0946/Fairness-Audit-of-NYC-Taxi-Pricing) | Tests whether ML pricing models are biased against low-income neighbourhoods |
 | [Plagiarism Detector (BERT)](https://github.com/mathan0946/Plagiarism-Detector-Using-BERT) | Semantic similarity using transformer embeddings and cosine scoring, served with Flask |
 | [EV Charging Session Prediction](https://github.com/mathan0946/EV-Charging-Session-Duration-Prediction) | EDA, clustering and regression for predicting charging-session duration |
