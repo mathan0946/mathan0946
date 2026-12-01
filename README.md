@@ -1,235 +1,262 @@
-# Hi there, I'm Mathana Guru Sabareesan S! 👋
-
-Welcome to my GitHub profile! I'm a passionate Computer Science and Engineering (CSE-AI) student at Amrita University, building innovative solutions at the intersection of artificial intelligence, educational technology, agricultural innovation, and web development.
-
----
-## 🚀 What I'm Building
-
-
-I'm passionate about creating **practical, impactful solutions** that solve real-world problems. My work spans from intelligent AI systems to interactive web applications, always with a focus on user experience and technical excellence.
-
-### 🎯 Current Focus Areas
-- **🤖 AI/ML Systems**: Developing intelligent applications using transformer models, BERT, and advanced NLP techniques
-- **🌐 Full-Stack Development**: Building responsive web applications with modern frameworks
-- **📚 Educational Technology**: Creating innovative learning platforms and AI-powered educational tools
-- **🌱 Agricultural AI**: Applying computer vision and ML to crop disease detection and precision farming
-- **🏥 Healthcare AI**: Applying machine learning to medical diagnosis and treatment recommendations
-- **🔬 Research & Innovation**: Contributing to academic research in AI and publishing findings
-
----
-
-## 🛠️ Tech Stack & Expertise
-
 <div align="center">
 
-### 💻 **Languages & Frameworks**
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+# Mathana Guru Sabareesan
 
-### 🚀 **Frameworks & Libraries**
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Gradio](https://img.shields.io/badge/Gradio-FF6B6B?style=for-the-badge&logo=gradio&logoColor=white)
+<a href="https://mathan-dev.vercel.app">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3200&pause=900&color=7C9CFF&center=true&vCenter=true&width=620&lines=AI+%2F+ML+Engineer;Agents+%E2%80%A2+MCP+%E2%80%A2+RAG+%E2%80%A2+GraphRAG;Teaching+machines+to+see%2C+read+and+reason" alt="AI / ML Engineer" />
+</a>
 
-### 🗄️ **Databases**
-![MySQL](https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
+**Intern @ Infineon Technologies** · B.Tech CSE (AI) @ Amrita School of AI · Coimbatore, India
 
-### 🧠 **AI/ML Technologies**
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-
-</div>
-
-**🔬 Specialized Technologies:**
-- **🤖 Deep Learning**: BERT, Transformers, Neural Networks, NLP Models
-- **🎓 EdTech**: Interactive learning systems, AI tutoring, educational analytics
-- **🌱 AgriTech**: Computer vision for crop monitoring, disease detection, precision agriculture
-- **👁️ Computer Vision**: Image processing, filtering algorithms, medical imaging
-- **📊 Data Science**: Predictive modeling, statistical analysis, data visualization
-
----
-
-## 🌟 Featured Projects
-
-<div align="center">
-
-### 🎓 **Educational Technology & AI Learning**
-
-</div>
-
-### 🤖 AI-Powered Multilingual Learning Assistant With Sign Language
-> *Breaking communication barriers through intelligent, adaptive learning*
-
-An innovative EdTech platform that revolutionizes sign language education through AI-powered recognition and personalized learning paths.
-
-**🚀 Key Features:**
-- **🌍 Multi-language Support**: Comprehensive sign language systems coverage
-- **🎯 Interactive Learning**: Real-time gesture recognition with instant feedback
-- **♿ Accessibility First**: Inclusive design for diverse learning needs
-- **📊 Progress Tracking**: AI-driven analytics for personalized learning journeys
-
-[🔗 **Explore Project**](https://github.com/mathan0946/AI-Powered-Multilingual-Sign-Language-Learning-Assistant)
-
----
-
-<div align="center">
-
-### 🎮 **Interactive Gaming & AI**
-
-</div>
-
-### 🎯 Java-Based Smart Tic-Tac-Toe with AI & Multiplayer
-> *Classic game meets modern AI intelligence*
-
-An enhanced gaming experience featuring sophisticated AI opponents and seamless multiplayer connectivity.
-
-**🚀 Key Features:**
-- **🧠 Smart AI**: Advanced minimax algorithm with multiple difficulty levels
-- **🌐 Multiplayer Magic**: Real-time networked gameplay experience
-- **🎨 Modern Interface**: Clean, responsive UI with smooth animations
-
-[🔗 **Play & Code**](https://github.com/mathan0946/Java-Based-Smart-Tic-Tac-Toe-With-Minimax-Ai-and-Multiplayer)
-
----
-
-<div align="center">
-
-### 📚 **Academic Research & AI**
-
-</div>
-
-### 📊 AI-Powered Research Paper Evaluation System
-> *Revolutionizing academic research through intelligent automation*
-
-A comprehensive platform that transforms how academic papers are evaluated, reviewed, and matched with relevant conferences.
-
-**🚀 Key Features:**
-- **🔍 BERT Integration**: Advanced semantic analysis for paper evaluation
-- **🎯 Smart Matching**: AI-driven conference recommendations
-- **📈 Evaluation Metrics**: Comprehensive scoring with detailed feedback
-- **📋 Automated Reports**: Professional evaluation summaries
-
-[🔗 **Research Tool**](https://github.com/mathan0946/AI-Powered-Research-Paper-Evaluation-and-Conference-Matching-System)
-
----
-
-<div align="center">
-
-### 🌱 **Agricultural AI & Smart farming**
-
-</div>
-
-### 🍅 TomatoCare: AI Smart Disease Detection & Treatment System
-> *Revolutionizing agriculture through precision AI diagnostics*
-
-An intelligent agricultural AI platform that transforms crop disease management through advanced computer vision and machine learning, empowering farmers with early detection and precision treatment solutions.
-
-**🚀 Key Features:**
-- **🔍 Advanced Plant Vision**: State-of-the-art computer vision for accurate disease identification in tomato crops
-- **💊 Smart Treatment Plans**: AI-driven personalized treatment recommendations for optimal crop health
-- **👨‍🌾 Farmer-Friendly Interface**: Intuitive design accessible to farmers with varying tech backgrounds
-- **📊 Crop Analytics**: Comprehensive health monitoring and predictive insights for better yields
-- **🌍 Scalable Agriculture**: Adaptable system for various crop types and farming scales
-
-[🔗 **AgriTech Solution**](https://github.com/mathan0946/TomatoCare-AI-Smart-Disease-Detection-and-Treatment-Recommendation-System)
-
----
-
-<div align="center">
-
-### 🔧 **Technical Innovation & Optimization**
-
-</div>
-
-
-### ⚡ EV Charging Session Analytics & Prediction
-> *Smart energy management through predictive analytics*
-
-A machine learning platform optimizing electric vehicle charging through intelligent predictions and data analysis.
-
-**🚀 Key Features:**
-- **🔮 Predictive Power**: Advanced ML models for session forecasting
-- **📊 Smart Analytics**: Comprehensive charging pattern analysis
-- **⚡ Optimization**: Energy efficiency through intelligent algorithms
-- **📈 Data Insights**: Actionable intelligence for charging infrastructure
-
-
-## 🎓 Academic & Research Background
-
-**Education**: B.Tech in Computer Science and Engineering (AI Specialization)  
-**Institution**: Amrita University, Coimbatore  
-**Focus Areas**: Artificial Intelligence, Machine Learning, Natural Language Processing
-
-**Research Interests**:
-- 🧠 Advanced NLP and transformer architectures
-- 🌱 Agricultural AI and precision farming technologies
-- 🎓 Educational technology and adaptive learning systems
-- 📚 Academic research automation and intelligent evaluation
-- ♿ Accessibility technologies and inclusive design
-
----
-
-## 🏆 What Sets My Work Apart
-
-<div align="center">
-
-| 🎯 **Real-World Impact** | 🔬 **Technical Depth** | 🎨 **User-Centric Design** |
-|:---:|:---:|:---:|
-| Every project addresses genuine problems with practical solutions | From low-level C programming to advanced AI model implementation | Focus on accessibility, usability, and inclusive technology |
-
-| 💡 **Innovation** | 📚 **Academic Rigor** | 🌱 **AgriTech & EdTech Focus** |
-|:---:|:---:|:---:|
-| Combining multiple technologies to create novel solutions | Research-backed approaches with proper evaluation metrics | Advancing agriculture and education through intelligent, adaptive technologies |
+[![Portfolio](https://img.shields.io/badge/Portfolio-mathan--dev.vercel.app-111?style=flat-square&logo=vercel&logoColor=white)](https://mathan-dev.vercel.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mathana-guru-sabareesan)
+[![Email](https://img.shields.io/badge/Email-mathanaguru18%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:mathanaguru18@gmail.com)
 
 </div>
 
 ---
 
+### `> whoami`
 
+I build AI systems that have to work outside the notebook. That means multi-agent pipelines that reason over knowledge graphs, MCP servers that give LLMs safe, read-only access to real data, and models small enough to run at the edge.
 
----
-
-## 🌐 Let's Connect & Collaborate
-
-<div align="center">
-
-<h3>🤝 Ready to build something amazing together?</h3>
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mathana-guru-sabareesan-s-46265528a/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=google-chrome&logoColor=white)](https://mathan0946.github.io/portfolio/)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mathanaguru18@gmail.com)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/_mathan_33_/profilecard/?igsh=c3J6MmUwNnA5enY3)
-
-</div>
+| | |
+|---|---|
+| **Now** | 11-month internship at **Infineon Technologies, Bengaluru** (Jul 2026 – Jun 2027) |
+| **Building** | **AgenticGrid**: an agentic root-cause-analysis platform for power grids (final-year thesis) |
+| **Signal** | **7th of 10,000** at the IIT Kharagpur Data Science Hackathon 2024 (GenAI + zero-shot classification, top 0.1%) |
+| **Shipped** | 30+ projects across energy, healthcare, agriculture, education, finance and developer tooling |
 
 ---
 
-## 🚀 Let's Collaborate & Build the Future
+### Agentic AI & MCP
 
-<div align="center">
+Most of my recent work is agentic: LLMs that plan, call tools, check their own work and hand off to humans or deterministic code when the stakes are high.
 
-### 💡 Always excited to work on innovative projects that make a real impact!
+<table>
+<tr>
+<td width="50%" valign="top">
 
-</div>
+**MCP servers I've built and integrated**
 
+- **Qdrant knowledge MCP** (FastMCP): semantic search over indexed research PDFs, with page-level context and source listing. It's read-only by design.
+- **Neo4j Cypher MCP**: lets agents query a live grid-topology knowledge graph. The agent generates Cypher from the graph schema and repairs failed queries.
+- **Documentation-retrieval MCP** in Bug Hunter, which grounds LLM bug explanations in official API docs.
+- **Read-only trading MCP** in TradeBot, which exposes market state to agents but has no order-placement tools.
 
-<div align="center">
+</td>
+<td width="50%" valign="top">
 
-<h2>💫 "Building tomorrow's educational technology today, one commit at a time." 🚀</h2>
+**Patterns I work with**
+
+- **LangGraph multi-agent pipelines**: context gathering, then hypothesis, investigation and synthesis
+- **Route → plan → tool-call → self-repair** loops with capped tool budgets
+- **Multi-engine LLM backends**: Gemini, Claude or local Ollama, with a deterministic fallback
+- **Human-in-the-loop**: operator review and feedback flow back into the graph
+- **Guardrails over trust**: agents propose, deterministic code enforces limits and executes
+- **GraphRAG + vector RAG** combined for grounded answers
+
+</td>
+</tr>
+</table>
+
+---
+
+### Featured work
+
+<table>
+<tr>
+<td colspan="2" valign="top">
+
+#### ⚡ AgenticGrid · 🔒 private (final-year thesis)
+`LangGraph` `MCP` `Neo4j` `Qdrant` `VAE-GAN` `Kafka` `FastAPI` `React` `GCP Cloud Run`
+
+**Autonomous power-grid monitoring with agentic root-cause analysis.** It implements the open-set event detection approach from Hu & Cheng (*IEEE Transactions on Industrial Informatics*, 2026) and adds an agent layer that explains what went wrong and what operators should do.
+
+- **Open-set detection:** A PyTorch VAE-GAN is trained only on healthy synchrophasor (PMU) data, and a 2D convex-hull boundary sits over its error space. Known faults get classified, and faults the model has never seen are flagged as *unknown* instead of being forced into a wrong label.
+- **Agentic RCA:** A 4-stage LangGraph pipeline (gather context → lead diagnostic → investigator → synthesis) pulls topology from **Neo4j via MCP**, weather from Open-Meteo and research context from **Qdrant via MCP**, then writes an operator briefing with the affected equipment and recommended dispatch action.
+- **Amply knowledge chat:** An MCP-backed LangGraph agent that routes questions, plans tool calls, auto-generates Cypher from the live graph schema and self-repairs failed lookups.
+- **Runs offline:** Switch between Gemini, Claude or a local Llama 3.2 3B on Ollama. Full RCA takes about 1.5 s on a 4 GB RTX 3050, so it can run on-premise and air-gapped.
+- **Full stack:** pandapower IEEE 14/39-bus simulator → Kafka streaming → FastAPI + WebSockets → React/TypeScript control-room UI and a React Native mobile app, deployable to GCP Cloud Run.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+#### [Bug Hunter](https://github.com/mathan0946/Bug_Hunter)
+`Agents` `MCP` `LLM reasoning` `Static analysis`
+
+Agentic system that localizes bugs in C++ code and explains them. Combines AST parsing and deterministic checks with documentation retrieval over an MCP server, then has an LLM write an evidence-backed explanation.
+
+</td>
+<td width="50%" valign="top">
+
+#### [The Paper Critic](https://github.com/mathan0946/AI-Powered-Research-Paper-Evaluation-and-Conference-Matching-System)
+`RAG` `Pathway Vector DB` `LLMs`
+
+Upload a research paper and get a venue recommendation in minutes. One-shot classification over a Pathway vector store, plus a chat agent that justifies every accept or reject with evidence from the paper.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+#### [BioRED NER + Relation Extraction](https://github.com/mathan0946/BioRED-NER-and-Relation-Extraction-Pipeline)
+`BioBERT` `LoRA / QLoRA` `Focal loss`
+
+Two-stage biomedical information extraction for genes, diseases, chemicals and variants, and the relations between them. Fine-tuned on a 4 GB RTX 3050 with LoRA/QLoRA adapters.
+
+</td>
+<td width="50%" valign="top">
+
+#### [Greenhouse Intelligence (TomatoCare)](https://github.com/mathan0946/TomatoCare-AI-Smart-Disease-Detection-and-Treatment-Recommendation-System)
+`MobileNetV2` `Edge AI` `Raspberry Pi` `MQTT`
+
+**94.7% accuracy** across 10 tomato disease classes, quantized for the edge. Sensor data streams over MQTT, and a companion app gives weather-aware treatment advice.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+#### [Voice of Every Learner](https://github.com/mathan0946/AI-Powered-Multilingual-Learning-Assistant-With-Sign-Language)
+`Speech` `Computer Vision` `NLP`
+
+Inclusive learning assistant that works in **7+ Indian languages**, with speech in, speech out and live sign-language recognition, so deaf and hard-of-hearing learners are fully supported.
+
+</td>
+<td width="50%" valign="top">
+
+#### [Flango](https://github.com/mathan0946/Flango) · [live](https://flango.vercel.app)
+`Gemini` `Sarvam AI` `Voice` `TypeScript`
+
+Theory-of-computation tutor you build automata with by voice. It analyses them in real time and has a multilingual chatbot tutor. Users bring their own API key, which stays in local storage.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+#### [Bayesian LSTM Forecaster](https://github.com/mathan0946/Bayesian_LSTM_Stock_Market_Predictor)
+`LSTM` `Bayesian optimization` `Uncertainty`
+
+Time-series forecasting that reports its own confidence: **1.78% test MAPE**, multi-step forecasts and calibrated uncertainty bands instead of a single point estimate.
+
+</td>
+<td width="50%" valign="top">
+
+#### [Comparative NER for Materials Science](https://github.com/mathan0946/Comparative-Analysis-of-NLP-Architectures-for-Materials-Science-Named-Entity-Recognition)
+`Transformers` `NER` `Benchmarking`
+
+Benchmarks NLP architectures for named-entity recognition on materials-mechanics and fatigue literature, a low-resource scientific domain.
+
+</td>
+</tr>
+</table>
+
+<details>
+<summary><b>More public projects</b></summary>
+<br>
+
+| Project | What it is |
+|---|---|
+| [Fairness Audit of NYC Taxi Pricing](https://github.com/mathan0946/Fairness-Audit-of-NYC-Taxi-Pricing) | Tests whether ML pricing models are biased against low-income neighbourhoods |
+| [Plagiarism Detector (BERT)](https://github.com/mathan0946/Plagiarism-Detector-Using-BERT) | Semantic similarity using transformer embeddings and cosine scoring, served with Flask |
+| [EV Charging Session Prediction](https://github.com/mathan0946/EV-Charging-Session-Duration-Prediction) | EDA, clustering and regression for predicting charging-session duration |
+| [Smart Tic-Tac-Toe](https://github.com/mathan0946/Java-Based-Smart-Tic-Tac-Toe-With-Minimax-AI-and-Multiplayer) | Unbeatable Minimax opponent written in Java |
+| [Image Filter in C](https://github.com/mathan0946/Image-Filter-Application-using-C-language) | From-scratch mean and median filtering on raw BMP pixel data |
+
+</details>
+
+---
+
+### Private work
+
+Some of my strongest work isn't public: internship code, thesis work under review, or projects that handle credentials. I'm happy to walk through any of these in a conversation.
+
+<details open>
+<summary><b>🔒 TradeBot: agentic swing-trading system</b></summary>
+<br>
+
+`Claude agents` `MCP` `Redis Streams` `Postgres` `Upstox API` `pytest`
+
+Agentic trading system for NSE cash equities, built with safety as the first requirement: **LLM agents plan, deterministic code enforces risk and executes.**
+
+- **Pure-function risk gate** with versioned hard limits. Every order passes risk gate → approval → re-check → broker-side stop.
+- Event-driven services (market feed, execution, watchdog, reconciliation) communicate over a durable, replayable **Redis Streams** bus.
+- Append-only **Postgres audit log** and decision journal. The broker is treated as the source of truth for positions and cash.
+- **Read-only MCP server** gives agents market and portfolio context without any order-placement tools.
+- Upstox REST and WebSocket (protobuf) integration, with a paper broker and replay data for testing.
+
+</details>
+
+<details>
+<summary><b>🔒 DermaQ: full-stack source</b></summary>
+<br>
+
+`React Native` `Expo` `TypeScript` `FastAPI` `Firebase` `EAS CI/CD`
+
+The codebase behind the public [DermaQ APK](https://github.com/mathan0946/DermaQ-App-APK). A React Native/Expo app with a FastAPI backend and Firebase auth and data. Features include OCR ingredient scanning with safety scoring, a voice-enabled multilingual skincare assistant, side-by-side product comparison and weather-aware routines. Android builds ship through an EAS CI/CD pipeline.
+
+</details>
+
+<details>
+<summary><b>🔒 More private projects</b></summary>
+<br>
+
+| Project | Summary |
+|---|---|
+| **Infineon Technologies** | Internship work (internal, can't be shared) |
+| **AgriGuru** | Agricultural assistant for data-driven farming decisions |
+| **Biomedical NER** | Entity extraction pipeline for clinical and biomedical text |
+| **Finovate** | Fintech platform with a React/TypeScript front end and a Python service layer |
+| **SkillSurge** | Skill-development and learning platform |
+
+</details>
+
+---
+
+### Toolkit
+
+**Languages & frameworks**
 
 <p>
+  <img src="https://skillicons.dev/icons?i=python,ts,js,cpp,c,java,react,nextjs,flask,fastapi,nodejs&theme=dark" alt="languages and frameworks" />
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer"/>
+**ML & deep learning**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv&theme=dark" alt="ml" />
+  &nbsp;
+  <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" height="40" alt="Hugging Face" />
+</p>
+
+**LLMs, agents & retrieval**
+
+<p>
+  <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langgraph&logoColor=white" alt="LangGraph" />
+  <img src="https://img.shields.io/badge/MCP-111111?style=for-the-badge&logo=modelcontextprotocol&logoColor=white" alt="MCP" />
+  <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude" />
+  <img src="https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini" />
+  <img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama" />
+  <img src="https://img.shields.io/badge/Neo4j-4581C3?style=for-the-badge&logo=neo4j&logoColor=white" alt="Neo4j" />
+  <img src="https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge&logo=qdrant&logoColor=white" alt="Qdrant" />
+</p>
+
+**Data, cloud & infra**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=kafka,redis,postgres,mysql,mongodb,firebase,docker,gcp,azure,raspberrypi,git,linux,vercel&theme=dark" alt="infra" />
+</p>
+
+---
+
+<div align="center">
+
+**Open to research collaborations, AI engineering roles and interesting problems.**
+<br>
+<sub>Built for the messy real world, one commit at a time.</sub>
 
 </div>
