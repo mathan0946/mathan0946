@@ -146,10 +146,10 @@ Time-series forecasting that reports its own confidence: **1.78% test MAPE**, mu
 </td>
 <td width="50%" valign="top">
 
-#### [Comparative NER for Materials Science](https://github.com/mathan0946/Comparative-Analysis-of-NLP-Architectures-for-Materials-Science-Named-Entity-Recognition)
-`Transformers` `NER` `Benchmarking`
+#### [DermaQ](https://github.com/mathan0946/DermaQ-App-APK) · [download APK](https://github.com/mathan0946/DermaQ-App-APK/releases/latest)
+`React Native` `FastAPI` `OCR` `Firebase` `EAS CI/CD`
 
-Benchmarks NLP architectures for named-entity recognition on materials-mechanics and fatigue literature, a low-resource scientific domain.
+AI skincare app that's live as an Android APK. It scans ingredient labels with OCR and scores them for safety, compares products side by side, adapts routines to the weather and includes a voice-enabled multilingual assistant. Built with Expo, a FastAPI backend and Firebase. The source is private.
 
 </td>
 </tr>
@@ -161,6 +161,7 @@ Benchmarks NLP architectures for named-entity recognition on materials-mechanics
 
 | Project | What it is |
 |---|---|
+| [Comparative NER for Materials Science](https://github.com/mathan0946/Comparative-Analysis-of-NLP-Architectures-for-Materials-Science-Named-Entity-Recognition) | Benchmarks NLP architectures for NER on materials-mechanics and fatigue literature |
 | [Fairness Audit of NYC Taxi Pricing](https://github.com/mathan0946/Fairness-Audit-of-NYC-Taxi-Pricing) | Tests whether ML pricing models are biased against low-income neighbourhoods |
 | [Plagiarism Detector (BERT)](https://github.com/mathan0946/Plagiarism-Detector-Using-BERT) | Semantic similarity using transformer embeddings and cosine scoring, served with Flask |
 | [EV Charging Session Prediction](https://github.com/mathan0946/EV-Charging-Session-Duration-Prediction) | EDA, clustering and regression for predicting charging-session duration |
@@ -188,16 +189,6 @@ Agentic trading system for NSE cash equities, built with safety as the first req
 - Append-only **Postgres audit log** and decision journal. The broker is treated as the source of truth for positions and cash.
 - **Read-only MCP server** gives agents market and portfolio context without any order-placement tools.
 - Upstox REST and WebSocket (protobuf) integration, with a paper broker and replay data for testing.
-
-</details>
-
-<details>
-<summary><b>🔒 DermaQ: full-stack source</b></summary>
-<br>
-
-`React Native` `Expo` `TypeScript` `FastAPI` `Firebase` `EAS CI/CD`
-
-The codebase behind the public [DermaQ APK](https://github.com/mathan0946/DermaQ-App-APK). A React Native/Expo app with a FastAPI backend and Firebase auth and data. Features include OCR ingredient scanning with safety scoring, a voice-enabled multilingual skincare assistant, side-by-side product comparison and weather-aware routines. Android builds ship through an EAS CI/CD pipeline.
 
 </details>
 
